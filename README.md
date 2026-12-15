@@ -1,4 +1,4 @@
-# Lab 02 – Hello World across Mobile Frameworks
+<img width="1920" height="1080" alt="flutter_counter" src="https://github.com/user-attachments/assets/3dd59d4f-b993-4da0-9d9b-49fed3ba1f35" /># Lab 02 – Hello World across Mobile Frameworks
 
 - **Họ tên:** Lê Nguyễn Thảo Anh
 - **MSSV:** 24090028
@@ -21,29 +21,48 @@ Máy: Windows __ , RAM __ GB. Máy ảo: Pixel __ , API __.
 - Android Studio __ (dùng lại từ Lab 01), Android SDK API __.
 - Tạo project: New Project → Empty Activity (Kotlin DSL).
 
-![Android Studio](screenshots/android_version.png)
-![SDK Manager](screenshots/SDK_platform.png)
-![Build](screenshots/SDK_tools.png)
-![App](screenshots/Jetpack Compose (Kotlin).png)
+![Android Studio]
+<img width="519" height="275" alt="android_version" src="https://github.com/user-attachments/assets/6da99476-e158-4e3a-ab6e-c94bb1354d87" />
+![SDK Manager]
+<img width="886" height="693" alt="SDK_platform" src="https://github.com/user-attachments/assets/370adb4c-3d60-470c-97e3-b3dd4ce72ff4" />
+<img width="886" height="693" alt="SDK_tools" src="https://github.com/user-attachments/assets/e200625d-4dac-4b72-8178-fac386d66775" />
+![App]
+<img width="471" height="402" alt="device_manager" src="https://github.com/user-attachments/assets/71247b5b-32df-41ca-a609-33a11f0aee67" />
+<img width="1338" height="1002" alt="Jetpack Compose (Kotlin)" src="https://github.com/user-attachments/assets/2bc87e92-8ddb-4573-8c79-650c4ad6943d" />
+
+
 
 ### Flutter
 - Flutter __ / Dart __, cài qua __ (VS Code / zip), thêm `flutter\bin` vào PATH.
 - Extension VS Code: Flutter, Dart.
 - Tạo project: `flutter create flutter_counter`, chạy: `flutter run`.
 
-![flutter --version](screenshots/flutter_version.png)
-![flutter doctor -v](screenshots/flutter_doctor.png)
-![flutter devices](screenshots/flutter_device.png)
-![App](screenshots/flutter_counter.png)
+![flutter --version]
+<img width="979" height="512" alt="flutter_version" src="https://github.com/user-attachments/assets/e8f0f0b7-9e73-42d3-8f1e-91eadc1ab6e5" />
+![flutter doctor -v]
+<img width="1082" height="891" alt="flutter_doctor" src="https://github.com/user-attachments/assets/3c2f4535-a1c2-4548-b66b-0c4a26329cb1" />
+<img width="1738" height="690" alt="flutter_doctor_after" src="https://github.com/user-attachments/assets/f5e3584b-4cc5-43aa-9f94-95d6e8711a89" />
+![flutter devices]
+<img width="1701" height="199" alt="flutter_device" src="https://github.com/user-attachments/assets/a656a8ca-ea38-442d-966b-ea8336dbd718" />
+![App]
+<img width="1920" height="1080" alt="flutter_counter" src="https://github.com/user-attachments/assets/6168f9e9-04e3-4750-a65e-4fc4fbfb8bc9" />
+
+
+
 
 ### React Native (Expo)
 - Node.js __ LTS, npm __, VS Code.
 - Tạo project: `npx create-expo-app@latest rn_counter --template blank-typescript`, chạy: `npx expo start` → `a` (Expo Go).
 
-![node npm](screenshots/node_version.png)
-![expo-doctor](screenshots/node_doctor.png)
-![expo start](screenshots/node_qr_app.png)
-![App](screenshots/rn_counter.png)
+![node npm]
+<img width="979" height="512" alt="node_version" src="https://github.com/user-attachments/assets/50684634-9642-4b7b-9b02-ef85f417faf4" />
+![expo-doctor]
+<img width="495" height="99" alt="node_doctor" src="https://github.com/user-attachments/assets/fa31625e-d534-4383-ba3d-513c3efd5f85" />
+![expo start]
+<img width="979" height="631" alt="node_qr_app" src="https://github.com/user-attachments/assets/359311a9-469b-4900-8a53-027de2a932a6" />
+![App]
+<img width="1920" height="1080" alt="rn_counter" src="https://github.com/user-attachments/assets/e0a5f7a9-2c22-46e0-b144-e7f17f96d2b7" />
+
 
 ## 2. Lỗi gặp phải và cách khắc phục
 
