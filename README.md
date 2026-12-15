@@ -21,10 +21,10 @@ Máy: Windows __ , RAM __ GB. Máy ảo: Pixel __ , API __.
 - Android Studio __ (dùng lại từ Lab 01), Android SDK API __.
 - Tạo project: New Project → Empty Activity (Kotlin DSL).
 
-![Android Studio](screenshots/compose_about.png)
-![SDK Manager](screenshots/compose_sdk.png)
-![Build](screenshots/compose_build.png)
-![App](screenshots/compose_app.png)
+![Android Studio](screenshots/android_version.png)
+![SDK Manager](screenshots/SDK_platform.png)
+![Build](screenshots/SDK_tools.png)
+![App](screenshots/Jetpack Compose (Kotlin).png)
 
 ### Flutter
 - Flutter __ / Dart __, cài qua __ (VS Code / zip), thêm `flutter\bin` vào PATH.
@@ -33,17 +33,17 @@ Máy: Windows __ , RAM __ GB. Máy ảo: Pixel __ , API __.
 
 ![flutter --version](screenshots/flutter_version.png)
 ![flutter doctor -v](screenshots/flutter_doctor.png)
-![flutter devices](screenshots/flutter_devices.png)
-![App](screenshots/flutter_app.png)
+![flutter devices](screenshots/flutter_device.png)
+![App](screenshots/flutter_counter.png)
 
 ### React Native (Expo)
 - Node.js __ LTS, npm __, VS Code.
 - Tạo project: `npx create-expo-app@latest rn_counter --template blank-typescript`, chạy: `npx expo start` → `a` (Expo Go).
 
-![node npm](screenshots/rn_node.png)
-![expo-doctor](screenshots/rn_doctor.png)
-![expo start](screenshots/rn_start.png)
-![App](screenshots/rn_app.png)
+![node npm](screenshots/node_version.png)
+![expo-doctor](screenshots/node_doctor.png)
+![expo start](screenshots/node_qr_app.png)
+![App](screenshots/rn_counter.png)
 
 ## 2. Lỗi gặp phải và cách khắc phục
 
